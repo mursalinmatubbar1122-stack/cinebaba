@@ -8,11 +8,11 @@
   'use strict';
 
   window.GTC_WEBSITE_CONFIG = {
-    siteName: 'GoToCinema',
-    pageTitle: 'Go To Cinema - Watch Movies, TV Shows & Anime',
-    logoText: 'GOTO CINEMA',
+    siteName: 'CineBaba',
+    pageTitle: 'Cine Baba - Watch Movies, TV Shows & Anime',
+    logoText: 'Cine Baba',
     logoImagePosition: 2,
-    logoImageUrl: 'logo-icon.png',
+    logoImageUrl: '#',
     logoImageAlt: 'GoToCinema logo'
   };
 
